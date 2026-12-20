@@ -1,0 +1,40 @@
+{
+  "version": "5",
+  "specifiers": {
+    "jsr:@core/iterutil@0.9": "0.9.0",
+    "jsr:@core/unknownutil@^4.3.0": "4.3.0",
+    "jsr:@cosense/std@0.33.0": "0.33.0",
+    "jsr:@cosense/types@0.12": "0.12.0",
+    "jsr:@cosense/types@0.12.0": "0.12.0",
+    "jsr:@std/async@^1.5.1": "1.5.1"
+  },
+  "jsr": {
+    "@core/iterutil@0.9.0": {
+      "integrity": "29a4ba1af8e79c2d63d96df4948bb995afb5256568401711ae97a1ef06cc67a8"
+    },
+    "@core/unknownutil@4.3.0": {
+      "integrity": "538a3687ffa81028e91d148818047df219663d0da671d906cecd165581ae55cc"
+    },
+    "@cosense/std@0.33.0": {
+      "integrity": "897f725dd4930b6a1b5e0c8cb9a84ff887814ced1b27d3c9caf7d38e3786512c",
+      "dependencies": [
+        "jsr:@core/iterutil",
+        "jsr:@core/unknownutil",
+        "jsr:@cosense/types@0.12",
+        "jsr:@std/async"
+      ]
+    },
+    "@cosense/types@0.12.0": {
+      "integrity": "25a9f9b0983387cf963733fce4b5f6550acf798b83104df6b4d980dab2c9b2a7"
+    },
+    "@std/async@1.5.1": {
+      "integrity": "c82455dc70cab29a0adf3ac8075db934785bffdd3902af5afcf25d21a74cfd86"
+    }
+  },
+  "remote": {
+    "https://esm.sh/preact@10.6.4": "2844efcf6197f49f24ad3b4078bf4b1f0a771bebd34809b214bea6d823577a9d",
+    "https://esm.sh/preact@10.6.4/denonext/hooks.mjs": "99d29d65a7a4fba79bb631a760ebad63da7afe4bbd88c3a27710ee78972aec32",
+    "https://esm.sh/preact@10.6.4/denonext/preact.mjs": "6ac158be1503ae357626e9f3b54d017fda7a43b8ebe93f9f70cb3bb1ba9f65c0",
+    "https://esm.sh/preact@10.6.4/hooks": "8a68acdc557e2dbb714a2121f7bb403f50cd287c1fe7ffa89cf499c44db27826"
+  }
+}

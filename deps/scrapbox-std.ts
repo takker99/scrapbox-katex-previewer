@@ -1,11 +1,10 @@
 export {
+  addCursorChangeListener,
   caret,
   cursor,
   editor,
   getCharDOM,
   getFormula,
-  takeCursor,
-} from "https://raw.githubusercontent.com/takker99/scrapbox-userscript-std/0.14.5/browser/dom/mod.ts";
-export type {
-  Position,
-} from "https://raw.githubusercontent.com/takker99/scrapbox-userscript-std/0.14.5/browser/dom/mod.ts";
+  removeCursorChangeListener,
+} from "jsr:@cosense/std@0.33.0/browser/dom";
+export type { Position } from "jsr:@cosense/std@0.33.0/browser/dom";
