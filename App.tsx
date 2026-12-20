@@ -22,7 +22,7 @@ import {
 export type Controller = (
   enable: () => void,
   disable: () => void,
-) => (void | (() => void));
+) => void | (() => void);
 
 /** `mount`に渡す初期化options*/
 export interface MountOptions {

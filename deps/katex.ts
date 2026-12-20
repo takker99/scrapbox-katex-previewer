@@ -162,6 +162,8 @@ declare global {
   }
 }
 
+const globalWithKatex = globalThis as typeof globalThis & { katex: Katex };
+
 // deno-lint-ignore no-namespace
 export namespace katex {
   export declare class ParseError implements Error {
@@ -182,16 +184,16 @@ export const importKaTeX = async (
   const url =
     `https://cdnjs.cloudflare.com/ajax/libs/KaTeX/${version}/katex.min.js`;
 
-  // すでに<script>が作られていた場合は、`window.katex`が生えるまで待つ
+  // すでに<script>が作られていた場合は、`globalWithKatex.katex`が生えるまで待つ
   if (document.querySelector(`script[src="${url}"]`)) {
-    if (window.katex !== undefined) {
-      return Promise.resolve(window.katex);
+    if (globalWithKatex.katex !== undefined) {
+      return Promise.resolve(globalWithKatex.katex);
     }
     return await new Promise<Katex>((resolve) => {
       const timer = setInterval(() => {
-        if (window.katex === undefined) return;
+        if (globalWithKatex.katex === undefined) return;
         clearInterval(timer);
-        resolve(window.katex);
+        resolve(globalWithKatex.katex);
       }, 500);
     });
   }
@@ -199,7 +201,7 @@ export const importKaTeX = async (
   const script = document.createElement("script");
   script.src = url;
   initialized ??= new Promise((resolve, reject) => {
-    script.onload = () => resolve(window.katex);
+    script.onload = () => resolve(globalWithKatex.katex);
     script.onerror = (e) => reject(e);
     document.head.append(script);
   });

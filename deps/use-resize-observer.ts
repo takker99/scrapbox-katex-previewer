@@ -155,10 +155,11 @@ const extractSize = (
   }
 
   // A couple bytes smaller than calling Array.isArray() and just as effective here.
-  return entry[boxProp][0] ? entry[boxProp][0][sizeType] : // TS complains about this, because the RO entry type follows the spec and does not reflect Firefox's current
-  // behaviour of returning objects instead of arrays for `borderBoxSize` and `contentBoxSize`.
-  // @ts-ignore see above
-    entry[boxProp][sizeType];
+  return entry[boxProp][0]
+    ? entry[boxProp][0][sizeType] // TS complains about this, because the RO entry type follows the spec and does not reflect Firefox's current
+    // behaviour of returning objects instead of arrays for `borderBoxSize` and `contentBoxSize`.
+    // @ts-ignore see above
+    : entry[boxProp][sizeType];
 };
 
 type RoundingFunction = (n: number) => number;

@@ -33,6 +33,8 @@
   },
   "remote": {
     "https://esm.sh/preact@10.6.4": "2844efcf6197f49f24ad3b4078bf4b1f0a771bebd34809b214bea6d823577a9d",
+    "https://esm.sh/preact@10.6.4/denonext/hooks.mjs": "99d29d65a7a4fba79bb631a760ebad63da7afe4bbd88c3a27710ee78972aec32",
+    "https://esm.sh/preact@10.6.4/denonext/preact.mjs": "6ac158be1503ae357626e9f3b54d017fda7a43b8ebe93f9f70cb3bb1ba9f65c0",
     "https://esm.sh/preact@10.6.4/hooks": "8a68acdc557e2dbb714a2121f7bb403f50cd287c1fe7ffa89cf499c44db27826"
   }
 }
