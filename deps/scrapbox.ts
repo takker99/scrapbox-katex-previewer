@@ -1,4 +1,1 @@
-export type {
-  Layout,
-  Scrapbox,
-} from "https://raw.githubusercontent.com/scrapbox-jp/types/0.3.4/userscript.ts";
+export type { Layout, Scrapbox } from "jsr:@cosense/types@0.12.0/userscript";
